@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Susmitha | Tech Blog</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Susmitha's Tech Blog</h1>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#blogs">Blogs</a>
+            <a href="#create">Create Post</a>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <h2>Welcome to My Tech World 🚀</h2>
+        <p>Computer Science Engineering Student | AI & ML Enthusiast | Web Developer</p>
+    </section>
+
+    <section id="about" class="about">
+        <h2>About Me</h2>
+        <p>
+            I am Susmitha, a passionate Computer Science Engineering student from 
+            Madanapalle Institute of Technology & Science.
+            I am interested in Artificial Intelligence, Machine Learning, 
+            Web Development and innovative technologies.
+        </p>
+        <ul>
+            <li><strong>Languages:</strong> Python, Java</li>
+            <li><strong>Web Development:</strong> HTML, CSS, JavaScript</li>
+            <li><strong>Database:</strong> MySQL</li>
+            <li><strong>Project:</strong> Currency Recognition (MSME Project)</li>
+        </ul>
+    </section>
+
+    <section id="blogs" class="blogs">
+        <h2>My Blog Posts</h2>
+
+        <div class="blog-container" id="blogContainer">
+
+            <div class="blog-card">
+                <h3>Introduction to Artificial Intelligence</h3>
+                <p>Artificial Intelligence enables machines to simulate human intelligence. 
+                It includes Machine Learning, NLP, Computer Vision and more.</p>
+            </div>
+
+            <div class="blog-card">
+                <h3>Why Web Development is Important</h3>
+                <p>Web development helps build interactive and responsive websites 
+                using HTML, CSS, and JavaScript.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="create" class="create">
+        <h2>Create New Blog Post</h2>
+        <input type="text" id="title" placeholder="Enter Blog Title">
+        <textarea id="content" placeholder="Write your blog content..."></textarea>
+        <button onclick="addPost()">Publish</button>
+    </section>
+
+    <footer>
+        <p>© 2026 Susmitha | Tech Blog</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
